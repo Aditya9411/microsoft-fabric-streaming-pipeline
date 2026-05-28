@@ -44,4 +44,3 @@ Power BI Dashboard
 MSc Data Analytics — National College of Ireland 🎓
 DP-700 Microsoft Fabric Analytics Engineer (in progress)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue)](https://linkedin.com/in/yourprofile)
